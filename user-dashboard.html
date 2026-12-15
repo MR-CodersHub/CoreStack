@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client Infrastructure Console — CoreStack User Dashboard</title>
+  <meta name="description" content="Manage active infrastructure subscriptions, monitor simulated server telemetry, track maintenance windows, and open support tickets.">
+  <script>document.documentElement.setAttribute('data-theme', localStorage.getItem('corestack_theme') || 'dark');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Orbitron:wght@600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/3d-engine.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="user-dashboard">
+  <a href="#mainContent" class="skip-link">Skip to dashboard</a>
+  <div id="pageTransition" class="page-transition" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark"><span class="brand-mark-inner"><svg viewBox="0 0 24 24" fill="none" stroke="#00f0ff" stroke-width="2.2"><polygon points="12 2 22 7.5 22 16.5 12 22 2 16.5 2 7.5 12 2"/><polyline points="12 22 12 12 22 7.5"/><line x1="12" y1="12" x2="2" y2="7.5"/></svg></span></span>
+        <span>CORESTACK<span class="brand-tag">INFRASTRUCTURE</span></span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item nav-dropdown">
+            <button type="button" class="nav-link" aria-haspopup="true">Architecture &#9662;</button>
+            <div class="nav-dropdown-menu">
+              <a href="solutions.html" class="nav-dropdown-link"><strong>Data Center Solutions</strong><span>Colocation, Cloud &amp; Optical Mesh</span></a>
+              <a href="infrastructure.html" class="nav-dropdown-link"><strong>Server Infrastructure</strong><span>Bare-Metal, Storage &amp; Switching</span></a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="security.html" class="nav-link">Security</a></li>
+          <li class="nav-item nav-dropdown">
+            <button type="button" class="nav-link" aria-haspopup="true">Operations &#9662;</button>
+            <div class="nav-dropdown-menu">
+              <a href="monitoring.html" class="nav-dropdown-link"><strong>Infrastructure Monitoring</strong><span>Simulated Telemetry &amp; Alerts</span></a>
+              <a href="support.html" class="nav-dropdown-link"><strong>Service Support</strong><span>24/7 NOC &amp; Remote Hands</span></a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme"></button>
+        <div class="nav-dropdown profile-dropdown">
+          <button type="button" class="profile-toggle" aria-haspopup="true" aria-label="Profile menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+          </button>
+          <div class="nav-dropdown-menu profile-menu">
+            <a href="login.html" class="nav-dropdown-link"><strong>Login / Signup</strong><span>Operator &amp; Tenant Access</span></a>
+            <a href="user-dashboard.html" class="nav-dropdown-link"><strong>User Dashboard</strong><span>Assets, Tickets &amp; Telemetry</span></a>
+            <a href="admin-dashboard.html" class="nav-dropdown-link"><strong>Admin Dashboard</strong><span>Fleet CRUD &amp; Rack Heatmaps</span></a>
+          </div>
+        </div>
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile navigation">
+    <div class="mobile-nav-group">
+      <span class="mobile-nav-label">Navigation</span>
+      <div class="mobile-nav-grid"><a href="index.html">Home</a><a href="about.html">About</a><a href="solutions.html">Solutions</a><a href="infrastructure.html">Infrastructure</a><a href="security.html">Security</a><a href="monitoring.html">Monitoring</a><a href="support.html">Support</a><a href="contact.html">Contact</a></div>
+    </div>
+    <div class="mobile-nav-group">
+      <span class="mobile-nav-label">Account &amp; Consoles</span>
+      <div class="mobile-nav-grid"><a href="login.html">Login / Signup</a><a href="user-dashboard.html">User Dashboard</a><a href="admin-dashboard.html">Admin Dashboard</a></div>
+    </div>
+  </div>
+
+  <main id="mainContent" style="padding-block:2.25rem 4.5rem;">
+    <div class="container dashboard-shell">
+      <aside class="glass-panel dash-sidebar" aria-label="Client dashboard sections">
+        <div class="font-mono text-cyan" style="font-size:0.74rem;margin-bottom:0.85rem;">PORTAL NAVIGATION</div>
+        <ul class="dash-nav-list">
+          <li><a href="#u-overview" class="dash-nav-link active">01 // Service Overview</a></li>
+          <li><a href="#u-assets" class="dash-nav-link">02 // Assets &amp; Nodes</a></li>
+          <li><a href="#u-monitoring" class="dash-nav-link">03 // Status Telemetry</a></li>
+          <li><a href="#u-maintenance" class="dash-nav-link">04 // Maintenance Log</a></li>
+          <li><a href="#u-support" class="dash-nav-link">05 // Tickets &amp; Alerts</a></li>
+          <li><a href="#u-settings" class="dash-nav-link">06 // Profile Settings</a></li>
+        </ul>
+        <div style="margin-top:1.25rem;padding-top:1rem;border-top:1px solid var(--border-subtle);">
+          <span class="sim-notice" style="width:100%;justify-content:center;">SIMULATED TENANT VIEW</span>
+        </div>
+      </aside>
+
+      <div class="dash-content">
+        <!-- SECTION 1: PERSONALIZED INFRASTRUCTURE SERVICE OVERVIEW -->
+        <section id="u-overview" class="dash-section" aria-label="Infrastructure Service Overview">
+          <div class="glass-panel" style="padding:1.65rem;">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;margin-bottom:1.35rem;">
+              <div>
+                <span class="font-mono text-cyan" style="font-size:0.76rem;">TENANT COMMAND // ACTIVE ALLOCATION</span>
+                <h1 id="userGreeting" style="font-size:clamp(1.35rem,1.2rem + 1vw,1.9rem);margin-top:0.25rem;">Elena Vance // Apex Orbital AI</h1>
+              </div>
+              <div style="display:flex;gap:0.65rem;flex-wrap:wrap;">
+                <a href="#u-support" class="btn btn-sm btn-primary">+ Open Ticket</a>
+                <a href="admin-dashboard.html" class="btn btn-sm btn-secondary">Switch to Admin View</a>
+              </div>
+            </div>
+
+            <div class="kpi-grid">
+              <div class="glass-panel kpi-card"><div class="font-mono text-muted" style="font-size:0.74rem;">ASSIGNED NODES</div><div id="uKpiNodes" class="kpi-value">0</div><span class="status-badge status-sim">LOCAL FLEET</span></div>
+              <div class="glass-panel kpi-card"><div class="font-mono text-muted" style="font-size:0.74rem;">ONLINE NODES</div><div id="uKpiOnline" class="kpi-value">0</div><span class="status-badge status-nominal">SIMULATED OK</span></div>
+              <div class="glass-panel kpi-card"><div class="font-mono text-muted" style="font-size:0.74rem;">ALLOCATED POWER</div><div id="uKpiPower" class="kpi-value">0 kW</div><span class="font-mono text-cyan" style="font-size:0.74rem;">A+B Dual Bus</span></div>
+              <div class="glass-panel kpi-card"><div class="font-mono text-muted" style="font-size:0.74rem;">OPEN REQUESTS</div><div id="uKpiTickets" class="kpi-value">0</div><span class="font-mono text-violet" style="font-size:0.74rem;">24/7 NOC Triage</span></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 2: ACTIVE SERVICE SUBSCRIPTIONS & INFRASTRUCTURE ASSETS -->
+        <section id="u-assets" class="dash-section" aria-label="Active Subscriptions and Assets">
+          <div class="glass-panel" style="padding:1.65rem;">
+            <div class="toolbar-row">
+              <div>
+                <h2 style="font-size:1.3rem;">02 // Active Subscriptions &amp; Infrastructure Nodes</h2>
+                <p class="text-muted" style="font-size:0.86rem;">Filter assigned bare-metal, GPU, and storage nodes.</p>
+              </div>
+              <div class="toolbar-filters">
+                <input id="userAssetSearch" type="search" class="form-control" placeholder="Search hostname or region...">
+                <select id="userAssetStatus" class="form-control">
+                  <option value="all">All Statuses</option>
+                  <option value="Online">Online</option>
+                  <option value="Maintenance">Maintenance</option>
+                  <option value="Degraded">Degraded</option>
+                </select>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Node ID</th><th>Hostname &amp; Tier</th><th>Region</th><th>Sim Load / Temp</th><th>Status</th></tr></thead>
+                <tbody id="userAssetBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 3: SERVER & SERVICE STATUS MONITORING -->
+        <section id="u-monitoring" class="dash-section" aria-label="Server Status Monitoring">
+          <div class="glass-panel" style="padding:1.65rem;">
+            <div class="toolbar-row">
+              <div>
+                <h2 style="font-size:1.3rem;">03 // Node Telemetry Monitor (Simulated Demo)</h2>
+                <p class="text-muted" style="font-size:0.86rem;">Cyan: CPU Utilization % &bull; Violet: Memory Utilization %</p>
+              </div>
+              <select id="userMonitorNode" class="form-control" style="max-width:290px;" aria-label="Select server node for telemetry"></select>
+            </div>
+            <div class="chart-box"><canvas id="userTelChart"></canvas></div>
+          </div>
+        </section>
+
+        <!-- SECTION 4: SERVICE REQUESTS & MAINTENANCE HISTORY -->
+        <section id="u-maintenance" class="dash-section" aria-label="Maintenance History">
+          <div class="glass-panel" style="padding:1.65rem;">
+            <h2 style="font-size:1.3rem;margin-bottom:0.35rem;">04 // Scheduled &amp; Historical Maintenance Windows</h2>
+            <p class="text-muted" style="font-size:0.86rem;margin-bottom:1rem;">Synced dynamically with Admin Operations scheduling.</p>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Window ID</th><th>Operation &amp; Region</th><th>Scheduled Time</th><th>Status</th></tr></thead>
+                <tbody id="userMaintBody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 5: SUPPORT TICKETS & NOTIFICATIONS -->
+        <section id="u-support" class="dash-section" aria-label="Support Tickets and Notifications">
+          <div class="grid-2" style="align-items:start;">
+            <div class="glass-panel" style="padding:1.65rem;">
+              <h2 style="font-size:1.25rem;margin-bottom:1rem;">05 // Dispatch New Support Ticket</h2>
+              <form id="newTicketForm" style="margin-bottom:1.5rem;">
+                <div class="form-group">
+                  <label for="tSubject" class="form-label">Incident / Request Subject</label>
+                  <input id="tSubject" type="text" class="form-control" placeholder="e.g., Request fiber patch loop check on VA1-R08" required>
+                </div>
+                <div class="grid-2" style="gap:0.75rem;">
+                  <div class="form-group">
+                    <label for="tCategory" class="form-label">Category</label>
+                    <select id="tCategory" class="form-control"><option>Remote Hands</option><option>Optical Interconnect</option><option>Hardware Diagnostics</option><option>Thermal / Power</option></select>
+                  </div>
+                  <div class="form-group">
+                    <label for="tPriority" class="form-label">Priority</label>
+                    <select id="tPriority" class="form-control"><option>Low</option><option selected>Medium</option><option>High</option></select>
+                  </div>
+                </div>
+                <button type="submit" class="btn btn-primary">Submit Ticket &rarr;</button>
+              </form>
+              <div id="userTicketList"></div>
+            </div>
+
+            <div class="glass-panel" style="padding:1.65rem;">
+              <h2 style="font-size:1.25rem;margin-bottom:1rem;">System Notifications Feed</h2>
+              <div id="userNotifList"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 6: PROFILE, ACCOUNT & SETTINGS MANAGEMENT -->
+        <section id="u-settings" class="dash-section" aria-label="Profile and Account Settings">
+          <div class="glass-panel" style="padding:1.65rem;">
+            <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;margin-bottom:1.25rem;">
+              <div>
+                <h2 style="font-size:1.3rem;">06 // Profile &amp; Account Preferences</h2>
+                <p class="text-muted" style="font-size:0.86rem;">Manage local session identity and alert preferences.</p>
+              </div>
+              <button type="button" id="logoutBtn" class="btn btn-danger">Sign Out Session</button>
+            </div>
+            <form id="userProfileForm">
+              <div class="grid-3">
+                <div class="form-group"><label for="profName" class="form-label">Operator Name</label><input id="profName" type="text" class="form-control"></div>
+                <div class="form-group"><label for="profOrg" class="form-label">Organization</label><input id="profOrg" type="text" class="form-control"></div>
+                <div class="form-group"><label for="profEmail" class="form-label">Email (Read-Only Demo)</label><input id="profEmail" type="email" class="form-control" readonly></div>
+              </div>
+              <button type="submit" class="btn btn-secondary">Save Profile Preferences</button>
+            </form>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>&copy; 2026 CoreStack Client Console.</span>
+        <span class="sim-notice">All client telemetry, tickets, and nodes operate on simulated LocalStorage data.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="backToTop" class="back-to-top" aria-label="Back to top">&uarr;</button>
+  <script type="module" src="js/core.js"></script>
+  <script type="module" src="js/dashboards.js"></script>
+</body>
+</html>

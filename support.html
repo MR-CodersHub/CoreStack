@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Service Support — CoreStack 24/7 NOC &amp; Remote Hands</title>
+  <meta name="description" content="Explore CoreStack preventive maintenance, interactive hardware troubleshooting diagnostics, rack optimization comparisons, and 24/7 support escalation.">
+  <script>document.documentElement.setAttribute('data-theme', localStorage.getItem('corestack_theme') || 'dark');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Orbitron:wght@600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/3d-engine.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="support">
+  <a href="#mainContent" class="skip-link">Skip to content</a>
+  <div id="pageTransition" class="page-transition" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark"><span class="brand-mark-inner"><svg viewBox="0 0 24 24" fill="none" stroke="#00f0ff" stroke-width="2.2"><polygon points="12 2 22 7.5 22 16.5 12 22 2 16.5 2 7.5 12 2"/><polyline points="12 22 12 12 22 7.5"/><line x1="12" y1="12" x2="2" y2="7.5"/></svg></span></span>
+        <span>CORESTACK<span class="brand-tag">INFRASTRUCTURE</span></span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item nav-dropdown">
+            <button type="button" class="nav-link" aria-haspopup="true">Architecture &#9662;</button>
+            <div class="nav-dropdown-menu">
+              <a href="solutions.html" class="nav-dropdown-link"><strong>Data Center Solutions</strong><span>Colocation, Cloud &amp; Optical Mesh</span></a>
+              <a href="infrastructure.html" class="nav-dropdown-link"><strong>Server Infrastructure</strong><span>Bare-Metal, Storage &amp; Switching</span></a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="security.html" class="nav-link">Security</a></li>
+          <li class="nav-item nav-dropdown">
+            <button type="button" class="nav-link" aria-haspopup="true">Operations &#9662;</button>
+            <div class="nav-dropdown-menu">
+              <a href="monitoring.html" class="nav-dropdown-link"><strong>Infrastructure Monitoring</strong><span>Simulated Telemetry &amp; Alerts</span></a>
+              <a href="support.html" class="nav-dropdown-link"><strong>Service Support</strong><span>24/7 NOC &amp; Remote Hands</span></a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme"></button>
+        <div class="nav-dropdown profile-dropdown">
+          <button type="button" class="profile-toggle" aria-haspopup="true" aria-label="Profile menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+          </button>
+          <div class="nav-dropdown-menu profile-menu">
+            <a href="login.html" class="nav-dropdown-link"><strong>Login / Signup</strong><span>Operator &amp; Tenant Access</span></a>
+            <a href="user-dashboard.html" class="nav-dropdown-link"><strong>User Dashboard</strong><span>Assets, Tickets &amp; Telemetry</span></a>
+            <a href="admin-dashboard.html" class="nav-dropdown-link"><strong>Admin Dashboard</strong><span>Fleet CRUD &amp; Rack Heatmaps</span></a>
+          </div>
+        </div>
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile navigation">
+    <div class="mobile-nav-group">
+      <span class="mobile-nav-label">Navigation</span>
+      <div class="mobile-nav-grid"><a href="index.html">Home</a><a href="about.html">About</a><a href="solutions.html">Solutions</a><a href="infrastructure.html">Infrastructure</a><a href="security.html">Security</a><a href="monitoring.html">Monitoring</a><a href="support.html">Support</a><a href="contact.html">Contact</a></div>
+    </div>
+    <div class="mobile-nav-group">
+      <span class="mobile-nav-label">Account &amp; Consoles</span>
+      <div class="mobile-nav-grid"><a href="login.html">Login / Signup</a><a href="user-dashboard.html">User Dashboard</a><a href="admin-dashboard.html">Admin Dashboard</a></div>
+    </div>
+  </div>
+
+  <main id="mainContent">
+    <!-- SECTION 1: TECHNICAL SUPPORT INTRODUCTION -->
+    <section class="page-hero" aria-label="Technical Support Introduction">
+      <div class="container hero-layout-split">
+        <div data-reveal="left">
+          <div class="eyebrow">SUPPORT // 24/7 REMOTE HANDS &amp; NOC</div>
+          <h1 class="page-hero-title">Direct Access to <span class="text-gradient">Tier-3 Systems Engineers</span></h1>
+          <p class="hero-sub">Zero scripted call centers. CoreStack connects you directly to on-site optical, power, and Linux kernel engineers stationed inside your data hall.</p>
+          <div class="hero-cta-row">
+            <a href="user-dashboard.html" class="btn btn-primary">Open Service Ticket &rarr;</a>
+            <a href="#diagTree" class="btn btn-secondary">Interactive Diagnostics</a>
+          </div>
+        </div>
+        <div class="media-frame" style="aspect-ratio:16/10;" data-reveal="right" data-tilt>
+          <img src="assets/images/sup-engineer-rack.jpg" alt="Data center engineer holding diagnostic tablet inspecting illuminated server rack" loading="lazy">
+          <div class="media-overlay"></div>
+          <div class="media-caption">
+            <span class="font-mono" style="font-size:0.78rem;">REMOTE HANDS // &lt; 15 MIN TARGET RESPONSE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: PREVENTIVE MAINTENANCE SERVICES -->
+    <section aria-label="Preventive Maintenance Services">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="eyebrow">02 // PREVENTIVE LIFECYCLE</div>
+          <h2 class="section-title">Proactive Hardware &amp; Facility Care Cycles</h2>
+          <p class="section-lead">Quarterly preventive engineering eliminates thermal drift, optical power decay, and UPS capacitor wear before incidents arise.</p>
+        </div>
+
+        <div class="grid-4" data-reveal>
+          <div class="glass-panel" style="padding:1.35rem;" data-tilt><span class="font-mono text-cyan">CYCLE Q1</span><h3 style="font-size:1.05rem;margin-block:0.45rem;">Optical Ferrule &amp; Laser Audit</h3><p class="text-muted" style="font-size:0.84rem;">OTDR reflectance sweeps and LC/MPO connector cleaning across core spine trunks.</p></div>
+          <div class="glass-panel" style="padding:1.35rem;" data-tilt><span class="font-mono text-violet">CYCLE Q2</span><h3 style="font-size:1.05rem;margin-block:0.45rem;">Coolant Loop &amp; Dielectric Purge</h3><p class="text-muted" style="font-size:0.84rem;">CDU glycol purity assay, filter swap, and quick-disconnect pressure inspection.</p></div>
+          <div class="glass-panel" style="padding:1.35rem;" data-tilt><span class="font-mono text-cyan">CYCLE Q3</span><h3 style="font-size:1.05rem;margin-block:0.45rem;">UPS &amp; Generator Load Bank</h3><p class="text-muted" style="font-size:0.84rem;">Live A/B static transfer simulation and HVO fuel polish verification.</p></div>
+          <div class="glass-panel" style="padding:1.35rem;" data-tilt><span class="font-mono text-violet">CYCLE Q4</span><h3 style="font-size:1.05rem;margin-block:0.45rem;">Signed BMC / BIOS Hardening</h3><p class="text-muted" style="font-size:0.84rem;">Cryptographically signed microcode and Redfish security posture rollouts.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SERVER TROUBLESHOOTING & DIAGNOSTICS -->
+    <section id="diagTree" aria-label="Interactive Troubleshooting Decision Tree">
+      <div class="container">
+        <div class="glass-panel" style="padding:2rem;" data-reveal>
+          <div class="eyebrow">03 // DIAGNOSTIC PLAYBOOK EXPLORER</div>
+          <h2 class="section-title">Select a Symptom to View CoreStack Engineering Triage</h2>
+          <div class="tab-pills" style="margin-top:1rem;">
+            <button type="button" class="tab-pill active" data-diag="thermal">Thermal Throttling</button>
+            <button type="button" class="tab-pill" data-diag="bgp">BGP / Optical Flap</button>
+            <button type="button" class="tab-pill" data-diag="nvme">NVMe SMART Alert</button>
+            <button type="button" class="tab-pill" data-diag="psu">PDU / PSU Fault</button>
+          </div>
+          <div id="diagPlaybook" class="glass-panel font-mono" style="padding:1.25rem;color:var(--cyan-plasma);font-size:0.88rem;">
+            Playbook TH-09: Verify CDU pump differential pressure -&gt; Inspect Rack cold-plate quick-disconnects -&gt; Trigger automated power-cap throttle if Delta-T &gt; 14&deg;C.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: INFRASTRUCTURE UPGRADES & OPTIMIZATION (BEFORE/AFTER SLIDER) -->
+    <section aria-label="Infrastructure Upgrades Comparison">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="eyebrow">04 // ARCHITECTURE MODERNIZATION</div>
+          <h2 class="section-title">Compare Legacy 10G Air Racks vs CoreStack 400G Liquid Vaults</h2>
+          <p class="section-lead">Drag the comparison slider to reveal CoreStack's power density, cabling discipline, and thermal upgrade benchmarks.</p>
+        </div>
+
+        <div id="baCompare" class="ba-compare" data-reveal>
+          <div class="ba-pane">
+            <span class="status-badge status-warning" style="align-self:flex-start;margin-bottom:0.75rem;">LEGACY ENTERPRISE RACK</span>
+            <h3>10GbE Copper &amp; Hot-Air Chilled Cabinets</h3>
+            <ul class="font-mono text-muted" style="margin-top:0.75rem;font-size:0.86rem;">
+              <li>&bull; Max 8–12 kW per cabinet</li>
+              <li>&bull; Simulated Facility PUE 1.65+</li>
+              <li>&bull; Copper trunk congestion &amp; airflow hotspots</li>
+            </ul>
+          </div>
+          <div class="ba-pane ba-pane-after">
+            <span class="status-badge status-nominal" style="align-self:flex-start;margin-bottom:0.75rem;">CORESTACK MODERNIZED MONOLITH</span>
+            <h3>400GbE / 800GbE Optical + Direct Liquid Cooling</h3>
+            <ul class="font-mono" style="margin-top:0.75rem;font-size:0.86rem;color:var(--cyan-plasma);">
+              <li>&bull; Up to 80 kW per cabinet</li>
+              <li>&bull; Simulated Facility PUE 1.14</li>
+              <li>&bull; Zero-drop Clos fabric + Redfish automated telemetry</li>
+            </ul>
+          </div>
+        </div>
+        <div style="margin-top:1rem;display:flex;align-items:center;gap:1rem;">
+          <label for="baRange" class="font-mono" style="font-size:0.8rem;">Reveal Comparison:</label>
+          <input id="baRange" type="range" min="10" max="90" value="50" class="range-slider" style="max-width:340px;">
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: TECHNICAL ASSISTANCE & SUPPORT PROCESS -->
+    <section aria-label="Support Escalation Process and FAQ">
+      <div class="container">
+        <div class="section-header centered" data-reveal>
+          <div class="eyebrow">05 // ESCALATION WORKFLOW</div>
+          <h2 class="section-title">How Every Incident Moves From Detection to Root-Cause</h2>
+        </div>
+
+        <div class="grid-4" style="margin-bottom:2rem;" data-reveal>
+          <div class="glass-panel" style="padding:1.25rem;"><span class="font-mono text-cyan">01. TRIAGE</span><p class="text-muted" style="font-size:0.84rem;margin-top:0.4rem;">Automated telemetry correlation or manual portal submission.</p></div>
+          <div class="glass-panel" style="padding:1.25rem;"><span class="font-mono text-cyan">02. DISPATCH</span><p class="text-muted" style="font-size:0.84rem;margin-top:0.4rem;">On-site Remote Hands technician assigned with Redfish console.</p></div>
+          <div class="glass-panel" style="padding:1.25rem;"><span class="font-mono text-violet">03. MITIGATE</span><p class="text-muted" style="font-size:0.84rem;margin-top:0.4rem;">Hardware swap, BGP route isolation, or optical splice verification.</p></div>
+          <div class="glass-panel" style="padding:1.25rem;"><span class="font-mono text-cyan">04. RFO</span><p class="text-muted" style="font-size:0.84rem;margin-top:0.4rem;">Full engineering Reason-For-Outage briefing delivered within 24h.</p></div>
+        </div>
+
+        <div class="accordion-list" style="max-width:860px;margin-inline:auto;" data-reveal>
+          <div class="accordion-item"><button type="button" class="accordion-trigger" aria-expanded="false"><span>Can we authorize third-party vendor escorts via the Client Dashboard?</span><span class="accordion-icon">+</span></button><div class="accordion-body"><div class="accordion-content">Yes — security-cleared tenant admins can pre-register escorted site access tickets bound to specific date windows and biometric checks.</div></div></div>
+          <div class="accordion-item"><button type="button" class="accordion-trigger" aria-expanded="false"><span>Are spare NVMe drives and optical transceivers stocked on site?</span><span class="accordion-icon">+</span></button><div class="accordion-body"><div class="accordion-content">Every CoreStack campus keeps cold spares for Gen5 E3.S drives, QSFP-DD optics, and hot-swap PSUs inside local bonded cages.</div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: SERVICE REQUEST & CONSULTATION CTA -->
+    <section aria-label="Service Request CTA">
+      <div class="container">
+        <div class="cta-portal" data-reveal="zoom">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1.5rem;">
+            <div>
+              <div class="eyebrow">06 // IMMEDIATE ASSISTANCE</div>
+              <h2 class="section-title">Submit a Simulated Service Ticket or Contact NOC Dispatch</h2>
+              <p class="section-lead">Manage active maintenance schedules and open tickets directly inside your Client Console.</p>
+            </div>
+            <div style="display:flex;gap:0.85rem;flex-wrap:wrap;">
+              <a href="user-dashboard.html" class="btn btn-lg btn-primary" data-magnetic>Client Support Portal &rarr;</a>
+              <a href="contact.html" class="btn btn-lg btn-secondary">Contact Engineering</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><a href="index.html" class="brand-logo" style="margin-bottom:0.9rem;"><span class="brand-mark"><span class="brand-mark-inner"><svg viewBox="0 0 24 24" fill="none" stroke="#00f0ff" stroke-width="2.2"><polygon points="12 2 22 7.5 22 16.5 12 22 2 16.5 2 7.5 12 2"/></svg></span></span><span>CORESTACK</span></a><p class="text-muted" style="font-size:0.86rem;">Hyperscale infrastructure demonstration platform.</p></div>
+        <div><div class="footer-heading">Infrastructure</div><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About CoreStack</a></li><li><a href="solutions.html">Data Center Solutions</a></li><li><a href="infrastructure.html">Server Infrastructure</a></li></ul></div>
+        <div><div class="footer-heading">Operations</div><ul class="footer-links"><li><a href="security.html">Security &amp; Compliance</a></li><li><a href="monitoring.html">Infrastructure Monitoring</a></li><li><a href="support.html">Service Support</a></li><li><a href="maintenance.html">Maintenance Window</a></li></ul></div>
+        <div><div class="footer-heading">Consoles</div><ul class="footer-links"><li><a href="login.html">Operator Login</a></li><li><a href="signup.html">Account Registration</a></li><li><a href="user-dashboard.html">Client Dashboard</a></li><li><a href="admin-dashboard.html">Admin Operations</a></li></ul></div>
+        <div><div class="footer-heading">Connect</div><ul class="footer-links"><li><a href="contact.html">Contact Engineering</a></li><li><a href="404.html">Route Diagnostics (404)</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2026 CoreStack Infrastructure Systems.</span><span class="sim-notice">Support workflows and response targets are illustrative front-end demos.</span></div>
+    </div>
+  </footer>
+
+  <button type="button" id="backToTop" class="back-to-top" aria-label="Back to top">&uarr;</button>
+  <script type="module" src="js/core.js"></script>
+  <script type="module" src="js/pages.js"></script>
+</body>
+</html>

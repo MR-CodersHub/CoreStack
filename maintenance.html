@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scheduled Maintenance — CoreStack Optical Spine Upgrade</title>
+  <meta name="description" content="CoreStack scheduled infrastructure maintenance window status, subsystem operational readout, cutover countdown, and emergency NOC support.">
+  <script>document.documentElement.setAttribute('data-theme', localStorage.getItem('corestack_theme') || 'dark');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Orbitron:wght@600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/3d-engine.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="maintenance">
+  <a href="#mainContent" class="skip-link">Skip to maintenance status</a>
+  <div id="pageTransition" class="page-transition" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark"><span class="brand-mark-inner"><svg viewBox="0 0 24 24" fill="none" stroke="#00f0ff" stroke-width="2.2"><polygon points="12 2 22 7.5 22 16.5 12 22 2 16.5 2 7.5 12 2"/><polyline points="12 22 12 12 22 7.5"/><line x1="12" y1="12" x2="2" y2="7.5"/></svg></span></span>
+        <span>CORESTACK<span class="brand-tag">INFRASTRUCTURE</span></span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item nav-dropdown">
+            <button type="button" class="nav-link" aria-haspopup="true">Architecture &#9662;</button>
+            <div class="nav-dropdown-menu">
+              <a href="solutions.html" class="nav-dropdown-link"><strong>Data Center Solutions</strong><span>Colocation, Cloud &amp; Optical Mesh</span></a>
+              <a href="infrastructure.html" class="nav-dropdown-link"><strong>Server Infrastructure</strong><span>Bare-Metal, Storage &amp; Switching</span></a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="security.html" class="nav-link">Security</a></li>
+          <li class="nav-item nav-dropdown">
+            <button type="button" class="nav-link" aria-haspopup="true">Operations &#9662;</button>
+            <div class="nav-dropdown-menu">
+              <a href="monitoring.html" class="nav-dropdown-link"><strong>Infrastructure Monitoring</strong><span>Simulated Telemetry &amp; Alerts</span></a>
+              <a href="support.html" class="nav-dropdown-link"><strong>Service Support</strong><span>24/7 NOC &amp; Remote Hands</span></a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme"></button>
+        <div class="nav-dropdown profile-dropdown">
+          <button type="button" class="profile-toggle" aria-haspopup="true" aria-label="Profile menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+          </button>
+          <div class="nav-dropdown-menu profile-menu">
+            <a href="login.html" class="nav-dropdown-link"><strong>Login / Signup</strong><span>Operator &amp; Tenant Access</span></a>
+            <a href="user-dashboard.html" class="nav-dropdown-link"><strong>User Dashboard</strong><span>Assets, Tickets &amp; Telemetry</span></a>
+            <a href="admin-dashboard.html" class="nav-dropdown-link"><strong>Admin Dashboard</strong><span>Fleet CRUD &amp; Rack Heatmaps</span></a>
+          </div>
+        </div>
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile navigation">
+    <div class="mobile-nav-group">
+      <span class="mobile-nav-label">Navigation</span>
+      <div class="mobile-nav-grid"><a href="index.html">Home</a><a href="about.html">About</a><a href="solutions.html">Solutions</a><a href="infrastructure.html">Infrastructure</a><a href="security.html">Security</a><a href="monitoring.html">Monitoring</a><a href="support.html">Support</a><a href="contact.html">Contact</a></div>
+    </div>
+    <div class="mobile-nav-group">
+      <span class="mobile-nav-label">Account &amp; Consoles</span>
+      <div class="mobile-nav-grid"><a href="login.html">Login / Signup</a><a href="user-dashboard.html">User Dashboard</a><a href="admin-dashboard.html">Admin Dashboard</a></div>
+    </div>
+  </div>
+
+  <main id="mainContent">
+    <!-- SECTION 1: CINEMATIC SERVER MAINTENANCE ENVIRONMENT -->
+    <section class="page-hero" aria-label="Maintenance Bay Environment">
+      <div class="container hero-layout-split">
+        <div data-reveal="left">
+          <div class="eyebrow" style="color:var(--status-warning);border-color:rgba(245,158,11,0.4);background:var(--status-warning-bg);">MNT-409 // SCHEDULED OPTICAL UPGRADE</div>
+          <h1 class="page-hero-title">Core Fabric <span class="text-gradient">Firmware &amp; Spine Cutover</span></h1>
+          <p class="hero-sub">This dedicated maintenance showcase demonstrates how CoreStack communicates live engineering windows, subsystem isolation status, and reopening countdowns.</p>
+          <span class="sim-notice">SIMULATED MAINTENANCE BULLETIN DEMO</span>
+        </div>
+        <div class="media-frame" style="aspect-ratio:16/10;" data-reveal="right" data-tilt>
+          <img src="assets/images/maint-amber-bay.jpg" alt="Server bay illuminated with amber diagnostic lights during maintenance" loading="lazy">
+          <div class="media-overlay"></div>
+          <div class="media-caption">
+            <span class="font-mono" style="font-size:0.78rem;">HALL B // DIAGNOSTIC BEACON ACTIVE</span>
+            <span class="status-badge status-warning">IN PROGRESS (SIM)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: MAINTENANCE ANNOUNCEMENT -->
+    <section class="section-tight" aria-label="Maintenance Announcement">
+      <div class="container">
+        <div class="glass-panel" style="padding:1.75rem;border-left:4px solid var(--status-warning);" data-reveal>
+          <div class="eyebrow" style="margin-bottom:0.5rem;">02 // ENGINEERING BULLETIN</div>
+          <h2 style="font-size:1.35rem;margin-bottom:0.5rem;">Non-Disruptive 800GbE Optical Transceiver Cutover (EU-WEST-FRA2)</h2>
+          <p class="text-muted">Redundant spine fabrics are shifting active optical traffic to Path B while Path A receives signed QSFP-DD microcode updates. Tenant bare-metal workloads remain isolated on secondary optical loops.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: INFRASTRUCTURE SERVICE STATUS INFORMATION -->
+    <section class="section-tight" aria-label="Subsystem Service Status">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="eyebrow">03 // SUBSYSTEM STATUS BOARD</div>
+          <h2 class="section-title">Simulated Facility Subsystem Readiness</h2>
+        </div>
+        <div class="grid-4" data-reveal>
+          <div class="glass-panel" style="padding:1.25rem;"><div class="font-mono text-muted" style="font-size:0.74rem;">COMPUTE VAULTS</div><strong style="display:block;margin-block:0.35rem;">Bare-Metal Fleet</strong><span class="status-badge status-nominal">ONLINE</span></div>
+          <div class="glass-panel" style="padding:1.25rem;"><div class="font-mono text-muted" style="font-size:0.74rem;">SPINE PATH A</div><strong style="display:block;margin-block:0.35rem;">Optical Control Plane</strong><span class="status-badge status-warning">UPGRADING</span></div>
+          <div class="glass-panel" style="padding:1.25rem;"><div class="font-mono text-muted" style="font-size:0.74rem;">THERMAL LOOPS</div><strong style="display:block;margin-block:0.35rem;">Liquid CDU Array</strong><span class="status-badge status-nominal">NOMINAL</span></div>
+          <div class="glass-panel" style="padding:1.25rem;"><div class="font-mono text-muted" style="font-size:0.74rem;">NOC DESK</div><strong style="display:block;margin-block:0.35rem;">Remote Hands Dispatch</strong><span class="status-badge status-nominal">ACTIVE 24/7</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: EXPECTED REOPENING INFORMATION -->
+    <section class="section-tight" aria-label="Expected Reopening Countdown">
+      <div class="container">
+        <div class="glass-panel" style="padding:2rem;" data-reveal>
+          <div class="eyebrow" style="margin-bottom:0.65rem;">04 // EXPECTED FULL RESTORATION</div>
+          <h2 style="font-size:1.4rem;margin-bottom:1.25rem;">Simulated Maintenance Window Countdown</h2>
+          <div class="countdown-grid">
+            <div class="countdown-box"><div class="countdown-num">00</div><div class="font-mono text-muted" style="font-size:0.72rem;">DAYS</div></div>
+            <div class="countdown-box"><div id="cdHours" class="countdown-num">02</div><div class="font-mono text-muted" style="font-size:0.72rem;">HOURS</div></div>
+            <div class="countdown-box"><div id="cdMins" class="countdown-num">18</div><div class="font-mono text-muted" style="font-size:0.72rem;">MINUTES</div></div>
+            <div class="countdown-box"><div id="cdSecs" class="countdown-num">44</div><div class="font-mono text-muted" style="font-size:0.72rem;">SECONDS</div></div>
+          </div>
+          <div class="fiber-line" style="margin-top:1.5rem;"></div>
+          <p class="font-mono text-cyan" style="font-size:0.8rem;margin-top:0.75rem;">PHASE 2 OF 4: FLASHING SIGNED SPINE ASIC MICROCODE (72% SIMULATED PROGRESS)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: STATUS NOTIFICATION SUBSCRIPTION -->
+    <section class="section-tight" aria-label="Status Update Subscription">
+      <div class="container">
+        <div class="glass-panel" style="padding:1.65rem;" data-reveal>
+          <h2 style="font-size:1.3rem;margin-bottom:0.4rem;">05 // Receive Automated Completion Notification</h2>
+          <p class="text-muted" style="font-size:0.88rem;margin-bottom:1rem;">Enter a corporate email address to test simulated cutover completion alerts.</p>
+          <form id="maintNotifyForm" style="display:flex;gap:0.75rem;flex-wrap:wrap;max-width:560px;">
+            <input id="maintEmail" type="email" class="form-control" style="flex:1;min-width:220px;" placeholder="noc-alerts@company.io" required>
+            <button type="submit" class="btn btn-primary">Subscribe to Updates</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: TECHNICAL SUPPORT CONTACT OPTION -->
+    <section aria-label="Technical Support Contact Option">
+      <div class="container">
+        <div class="cta-portal" data-reveal="zoom">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1.5rem;">
+            <div>
+              <div class="eyebrow">06 // EMERGENCY NOC ESCALATION</div>
+              <h2 class="section-title">Need Direct Assistance During Scheduled Windows?</h2>
+              <p class="section-lead">Reach CoreStack on-site engineers directly or return to the primary platform overview.</p>
+            </div>
+            <div style="display:flex;gap:0.85rem;flex-wrap:wrap;">
+              <a href="support.html" class="btn btn-lg btn-primary">Contact NOC Support &rarr;</a>
+              <a href="index.html" class="btn btn-lg btn-secondary">Return to Home</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>&copy; 2026 CoreStack Maintenance Portal.</span>
+        <span class="sim-notice">Countdown &amp; subsystem notices are simulated demonstration displays.</span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="backToTop" class="back-to-top" aria-label="Back to top">&uarr;</button>
+  <script type="module" src="js/core.js"></script>
+  <script type="module" src="js/pages.js"></script>
+</body>
+</html>

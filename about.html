@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us — CoreStack Hyperscale Infrastructure</title>
+  <meta name="description" content="Discover CoreStack's engineering ethos, hyperscale data center campuses, liquid cooling expertise, and global leadership.">
+  <script>document.documentElement.setAttribute('data-theme', localStorage.getItem('corestack_theme') || 'dark');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Orbitron:wght@600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/3d-engine.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body data-page="about">
+  <a href="#mainContent" class="skip-link">Skip to content</a>
+  <div id="pageTransition" class="page-transition" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark"><span class="brand-mark-inner"><svg viewBox="0 0 24 24" fill="none" stroke="#00f0ff" stroke-width="2.2"><polygon points="12 2 22 7.5 22 16.5 12 22 2 16.5 2 7.5 12 2"/><polyline points="12 22 12 12 22 7.5"/><line x1="12" y1="12" x2="2" y2="7.5"/></svg></span></span>
+        <span>CORESTACK<span class="brand-tag">INFRASTRUCTURE</span></span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+          <li class="nav-item"><a href="about.html" class="nav-link">About</a></li>
+          <li class="nav-item nav-dropdown">
+            <button type="button" class="nav-link" aria-haspopup="true">Architecture &#9662;</button>
+            <div class="nav-dropdown-menu">
+              <a href="solutions.html" class="nav-dropdown-link"><strong>Data Center Solutions</strong><span>Colocation, Cloud &amp; Optical Mesh</span></a>
+              <a href="infrastructure.html" class="nav-dropdown-link"><strong>Server Infrastructure</strong><span>Bare-Metal, Storage &amp; Switching</span></a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="security.html" class="nav-link">Security</a></li>
+          <li class="nav-item nav-dropdown">
+            <button type="button" class="nav-link" aria-haspopup="true">Operations &#9662;</button>
+            <div class="nav-dropdown-menu">
+              <a href="monitoring.html" class="nav-dropdown-link"><strong>Infrastructure Monitoring</strong><span>Simulated Telemetry &amp; Alerts</span></a>
+              <a href="support.html" class="nav-dropdown-link"><strong>Service Support</strong><span>24/7 NOC &amp; Remote Hands</span></a>
+            </div>
+          </li>
+          <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle color theme"></button>
+        <div class="nav-dropdown profile-dropdown">
+          <button type="button" class="profile-toggle" aria-haspopup="true" aria-label="Profile menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>
+          </button>
+          <div class="nav-dropdown-menu profile-menu">
+            <a href="login.html" class="nav-dropdown-link"><strong>Login / Signup</strong><span>Operator &amp; Tenant Access</span></a>
+            <a href="user-dashboard.html" class="nav-dropdown-link"><strong>User Dashboard</strong><span>Assets, Tickets &amp; Telemetry</span></a>
+            <a href="admin-dashboard.html" class="nav-dropdown-link"><strong>Admin Dashboard</strong><span>Fleet CRUD &amp; Rack Heatmaps</span></a>
+          </div>
+        </div>
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile navigation">
+    <div class="mobile-nav-group">
+      <span class="mobile-nav-label">Navigation</span>
+      <div class="mobile-nav-grid"><a href="index.html">Home</a><a href="about.html">About</a><a href="solutions.html">Solutions</a><a href="infrastructure.html">Infrastructure</a><a href="security.html">Security</a><a href="monitoring.html">Monitoring</a><a href="support.html">Support</a><a href="contact.html">Contact</a></div>
+    </div>
+    <div class="mobile-nav-group">
+      <span class="mobile-nav-label">Account &amp; Consoles</span>
+      <div class="mobile-nav-grid"><a href="login.html">Login / Signup</a><a href="user-dashboard.html">User Dashboard</a><a href="admin-dashboard.html">Admin Dashboard</a></div>
+    </div>
+  </div>
+
+  <main id="mainContent">
+    <!-- SECTION 1: CORESTACK BRAND INTRODUCTION -->
+    <section class="page-hero" aria-label="CoreStack Brand Introduction">
+      <div class="container hero-layout-split">
+        <div data-reveal="left">
+          <div class="eyebrow">ABOUT // CORESTACK GLOBAL INFRASTRUCTURE</div>
+          <h1 class="page-hero-title">Engineering the Physical Backbone of <span class="text-gradient">Next-Generation Compute</span></h1>
+          <p class="hero-sub">Founded by thermal physicists, kernel architects, and optical network engineers, CoreStack constructs sovereign hyperscale facilities designed for extreme density and deterministic execution.</p>
+          <div class="hero-cta-row">
+            <a href="solutions.html" class="btn btn-primary">Explore Vault Architecture</a>
+            <a href="contact.html" class="btn btn-secondary">Partner With Us</a>
+          </div>
+        </div>
+        <div class="media-frame" style="aspect-ratio:16/10;" data-reveal="right" data-tilt>
+          <img src="assets/images/about-campus-exterior.jpg" alt="CoreStack hyperscale data center architectural exterior at twilight">
+          <div class="media-overlay"></div>
+          <div class="media-caption">
+            <span class="font-mono" style="font-size:0.78rem;">ASHBURN FLAGSHIP // CAMPUS VA1</span>
+            <span class="status-badge status-sim">180 MW CAMPUS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: TECHNICAL VISION & INFRASTRUCTURE PHILOSOPHY -->
+    <section aria-label="Technical Vision and Philosophy">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="eyebrow">02 // EVOLUTION &amp; VISION</div>
+          <h2 class="section-title">From Single Bare-Metal Halls to Autonomous Optical Fabrics</h2>
+          <p class="section-lead">Our engineering roadmap continuously replaces mechanical inefficiencies with solid-state electrical transfer and closed-loop liquid thermal recovery.</p>
+        </div>
+
+        <div class="timeline-track" data-reveal>
+          <div class="glass-panel" style="padding:1.4rem;" data-tilt>
+            <span class="font-mono text-cyan">2019 // ORIGIN</span>
+            <h3 style="font-size:1.15rem;margin-block:0.5rem;">Ashburn Core Launch</h3>
+            <p class="text-muted" style="font-size:0.88rem;">Commissioned first 25 MW carrier-neutral facility with dual underground optical entry vaults.</p>
+          </div>
+          <div class="glass-panel" style="padding:1.4rem;" data-tilt>
+            <span class="font-mono text-cyan">2022 // TRANS-OCEANIC</span>
+            <h3 style="font-size:1.15rem;margin-block:0.5rem;">Frankfurt &amp; Singapore Expansion</h3>
+            <p class="text-muted" style="font-size:0.88rem;">Lit dedicated 400G DWDM subsea wavelengths uniting European and APAC financial clusters.</p>
+          </div>
+          <div class="glass-panel" style="padding:1.4rem;" data-tilt>
+            <span class="font-mono text-violet">2024 // LIQUID SHIFT</span>
+            <h3 style="font-size:1.15rem;margin-block:0.5rem;">Direct-to-Chip Standard</h3>
+            <p class="text-muted" style="font-size:0.88rem;">Transitioned AI compute halls to 80 kW closed-loop CDU manifolds with zero evaporative loss.</p>
+          </div>
+          <div class="glass-panel" style="padding:1.4rem;" data-tilt>
+            <span class="font-mono text-cyan">2026 // AUTONOMOUS</span>
+            <h3 style="font-size:1.15rem;margin-block:0.5rem;">800GbE Zero-Trust Fabric</h3>
+            <p class="text-muted" style="font-size:0.88rem;">Deployed hardware MACsec wire-speed encryption and automated predictive telemetry fabrics.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: ENGINEERING EXPERTISE & TECHNICAL CAPABILITIES -->
+    <section aria-label="Engineering Expertise and Technical Capabilities">
+      <div class="container">
+        <div class="asymmetric-split">
+          <div data-reveal="left">
+            <div class="eyebrow">03 // ENGINEERING DOMAINS</div>
+            <h2 class="section-title">Multidisciplinary Systems Mastery</h2>
+            <p class="section-lead" style="margin-bottom:1.25rem;">Filter our core engineering specialties across thermal physics, optical silicon, power transfer, and kernel virtualization.</p>
+
+            <div class="tab-pills">
+              <button type="button" class="tab-pill active" data-eng-filter="all">All Disciplines</button>
+              <button type="button" class="tab-pill" data-eng-filter="thermal">Thermal</button>
+              <button type="button" class="tab-pill" data-eng-filter="optical">Optical</button>
+              <button type="button" class="tab-pill" data-eng-filter="power">Power</button>
+            </div>
+
+            <div class="grid-2" style="gap:0.9rem;">
+              <div class="glass-panel" style="padding:1.15rem;" data-eng-cat="thermal">
+                <strong class="text-cyan font-mono" style="font-size:0.8rem;">THERMAL LAB</strong>
+                <h3 style="font-size:1rem;margin-top:0.35rem;">CDU Micro-Channel Manifolds</h3>
+                <p class="text-muted" style="font-size:0.84rem;">45&deg;C facility water loops enabling compressorless heat rejection across temperate zones.</p>
+              </div>
+              <div class="glass-panel" style="padding:1.15rem;" data-eng-cat="optical">
+                <strong class="text-violet font-mono" style="font-size:0.8rem;">OPTICAL LAB</strong>
+                <h3 style="font-size:1rem;margin-top:0.35rem;">Coherent 800G DWDM Waves</h3>
+                <p class="text-muted" style="font-size:0.84rem;">Non-blocking Clos spines engineered with sub-microsecond cut-through optical switching.</p>
+              </div>
+              <div class="glass-panel" style="padding:1.15rem;" data-eng-cat="power">
+                <strong class="text-cyan font-mono" style="font-size:0.8rem;">POWER LAB</strong>
+                <h3 style="font-size:1rem;margin-top:0.35rem;">2N+1 Solid-State Bus</h3>
+                <p class="text-muted" style="font-size:0.84rem;">Zero-transfer-gap static switches paired with LFP battery arrays and HVO biofuel backup.</p>
+              </div>
+              <div class="glass-panel" style="padding:1.15rem;" data-eng-cat="thermal">
+                <strong class="text-violet font-mono" style="font-size:0.8rem;">ROBOTICS</strong>
+                <h3 style="font-size:1rem;margin-top:0.35rem;">Predictive Infrared Mapping</h3>
+                <p class="text-muted" style="font-size:0.84rem;">Automated rack-aisle thermal sweeps isolating hotspot anomalies prior to silicon throttling.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="media-frame" style="aspect-ratio:16/10;" data-reveal="right" data-tilt>
+            <img src="assets/images/about-thermal-cooling.jpg" alt="Direct-to-chip liquid cooling stainless steel manifolds connected to servers" loading="lazy">
+            <div class="media-overlay"></div>
+            <div class="media-caption">
+              <span class="font-mono" style="font-size:0.78rem;">LIQUID COOLING MANIFOLD // 80 KW READY</span>
+              <span class="status-badge status-nominal">CLOSED LOOP</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: DATA CENTER FACILITIES & GLOBAL INFRASTRUCTURE -->
+    <section aria-label="Global Data Center Facilities">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <div class="eyebrow">04 // GLOBAL FOOTPRINT</div>
+          <h2 class="section-title">Interactive Campus Topology &amp; Substation Resilience</h2>
+          <p class="section-lead">Click any facility node on the interactive optical topology canvas below to inspect simulated campus power capacity, PUE target, and carrier peers.</p>
+        </div>
+
+        <div class="grid-2" style="align-items:stretch;" data-reveal>
+          <div class="glass-panel" style="padding:1.25rem;display:flex;flex-direction:column;">
+            <span class="status-badge status-sim" style="align-self:flex-start;margin-bottom:0.75rem;">INTERACTIVE TOPOLOGY MAP (CLICK NODES)</span>
+            <canvas id="aboutTopologyCanvas" style="width:100%;height:300px;cursor:pointer;"></canvas>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:1.15rem;">
+            <div id="facilityNodePanel" class="glass-panel" style="padding:1.45rem;"></div>
+            <div class="media-frame" style="aspect-ratio:16/9;">
+              <img src="assets/images/about-power-substation.jpg" alt="CoreStack redundant electrical UPS and high-voltage power bay" loading="lazy">
+              <div class="media-overlay"></div>
+              <div class="media-caption">
+                <span class="font-mono" style="font-size:0.76rem;">ELECTRICAL BAY // N+2 REDUNDANT UPS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: PROFESSIONAL TEAM & OPERATIONAL EXCELLENCE -->
+    <section aria-label="Operational Team and Engineering Leadership">
+      <div class="container">
+        <div class="asymmetric-split">
+          <div class="media-frame" style="aspect-ratio:16/10;" data-reveal="left" data-tilt>
+            <img src="assets/images/about-noc-engineers.jpg" alt="CoreStack infrastructure engineers inspecting illuminated server racks inside data center aisle" loading="lazy">
+            <div class="media-overlay"></div>
+            <div class="media-caption">
+              <span class="font-mono" style="font-size:0.78rem;">ON-SITE REMOTE HANDS // 24/7 OPERATIONS</span>
+            </div>
+          </div>
+
+          <div data-reveal="right">
+            <div class="eyebrow">05 // OPERATIONAL COMMAND</div>
+            <h2 class="section-title">24/7 On-Site Systems Engineers, Never Outsourced</h2>
+            <p class="section-lead" style="margin-bottom:1.4rem;">Every CoreStack facility is staffed around the clock by certified optical technicians, thermal specialists, and bare-metal firmware engineers.</p>
+            <div class="grid-2" style="gap:1rem;">
+              <div class="glass-panel" style="padding:1.2rem;" data-tilt>
+                <span class="font-mono text-cyan" style="font-size:0.74rem;">CHIEF ARCHITECT</span>
+                <h3 style="font-size:1.1rem;margin-top:0.25rem;">Dr. Aris Thorne</h3>
+                <p class="text-muted" style="font-size:0.84rem;">Former hyperscale thermal physicist leading 80 kW direct liquid rack standardization.</p>
+              </div>
+              <div class="glass-panel" style="padding:1.2rem;" data-tilt>
+                <span class="font-mono text-violet" style="font-size:0.74rem;">VP OPTICAL FABRIC</span>
+                <h3 style="font-size:1.1rem;margin-top:0.25rem;">Sora Takahashi</h3>
+                <p class="text-muted" style="font-size:0.84rem;">Architect of CoreStack's sub-millisecond metro DWDM rings and BGP Anycast mesh.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: STRATEGIC PARTNERSHIPS & BUSINESS CTA -->
+    <section aria-label="Strategic Partnerships and CTA">
+      <div class="container">
+        <div class="marquee-wrap glass-panel" style="padding:1.3rem;margin-bottom:2rem;overflow:hidden;" data-reveal>
+          <div class="marquee-track font-mono" style="font-size:0.86rem;color:var(--text-secondary);">
+            <span>TIER-1 OPTICAL CARRIER ALLIANCE</span><span>&bull;</span>
+            <span>SILICON CO-DESIGN CONSORTIUM</span><span>&bull;</span>
+            <span>CLEAN GRID HYDRO &amp; WIND PPA</span><span>&bull;</span>
+            <span>OPEN COMPUTE PROJECT MEMBER</span><span>&bull;</span>
+            <span>FIPS 140-3 HARDWARE ENCLAVE LABS</span><span>&bull;</span>
+            <span>TIER-1 OPTICAL CARRIER ALLIANCE</span><span>&bull;</span>
+            <span>SILICON CO-DESIGN CONSORTIUM</span><span>&bull;</span>
+            <span>CLEAN GRID HYDRO &amp; WIND PPA</span><span>&bull;</span>
+            <span>OPEN COMPUTE PROJECT MEMBER</span>
+          </div>
+        </div>
+
+        <div class="cta-portal" data-reveal="zoom">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1.5rem;">
+            <div>
+              <div class="eyebrow">06 // STRATEGIC ALLIANCES</div>
+              <h2 class="section-title">Build With CoreStack Global Operations</h2>
+              <p class="section-lead">Explore wholesale colocation megawatt blocks, carrier peering exchanges, or OEM hardware qualification.</p>
+            </div>
+            <div style="display:flex;gap:0.85rem;flex-wrap:wrap;">
+              <a href="contact.html" class="btn btn-lg btn-primary" data-magnetic>Contact Partnership Desk &rarr;</a>
+              <a href="security.html" class="btn btn-lg btn-secondary">Review Compliance</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><a href="index.html" class="brand-logo" style="margin-bottom:0.9rem;"><span class="brand-mark"><span class="brand-mark-inner"><svg viewBox="0 0 24 24" fill="none" stroke="#00f0ff" stroke-width="2.2"><polygon points="12 2 22 7.5 22 16.5 12 22 2 16.5 2 7.5 12 2"/></svg></span></span><span>CORESTACK</span></a><p class="text-muted" style="font-size:0.86rem;">Hyperscale infrastructure demonstration platform.</p></div>
+        <div><div class="footer-heading">Infrastructure</div><ul class="footer-links"><li><a href="index.html">Home</a></li><li><a href="about.html">About CoreStack</a></li><li><a href="solutions.html">Data Center Solutions</a></li><li><a href="infrastructure.html">Server Infrastructure</a></li></ul></div>
+        <div><div class="footer-heading">Operations</div><ul class="footer-links"><li><a href="security.html">Security &amp; Compliance</a></li><li><a href="monitoring.html">Infrastructure Monitoring</a></li><li><a href="support.html">Service Support</a></li><li><a href="maintenance.html">Maintenance Window</a></li></ul></div>
+        <div><div class="footer-heading">Consoles</div><ul class="footer-links"><li><a href="login.html">Operator Login</a></li><li><a href="signup.html">Account Registration</a></li><li><a href="user-dashboard.html">Client Dashboard</a></li><li><a href="admin-dashboard.html">Admin Operations</a></li></ul></div>
+        <div><div class="footer-heading">Connect</div><ul class="footer-links"><li><a href="contact.html">Contact Engineering</a></li><li><a href="404.html">Route Diagnostics (404)</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2026 CoreStack Infrastructure Systems.</span><span class="sim-notice">All telemetry &amp; metrics represent simulated demonstration environments.</span></div>
+    </div>
+  </footer>
+
+  <button type="button" id="backToTop" class="back-to-top" aria-label="Back to top">&uarr;</button>
+  <script type="module" src="js/core.js"></script>
+  <script type="module" src="js/pages.js"></script>
+</body>
+</html>
