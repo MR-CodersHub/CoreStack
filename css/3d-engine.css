@@ -13,12 +13,7 @@
   padding-block: 3.5rem 4rem;
   background: radial-gradient(ellipse 80% 65% at 50% 42%, rgba(0, 240, 255, 0.14), transparent 65%),
               radial-gradient(ellipse 70% 60% at 50% 60%, rgba(123, 44, 191, 0.18), transparent 72%),
-              var(--bg-void);
-}
-
-[data-theme="light"] .hero-3d-stage {
-  background: radial-gradient(ellipse 80% 65% at 50% 42%, rgba(2, 132, 199, 0.14), transparent 65%),
-              linear-gradient(180deg, #dbeafe 0%, #f1f5f9 100%);
+              #02040a;
 }
 
 .hero-canvas-bg {
@@ -246,6 +241,9 @@
   border-radius: var(--radius-md);
   background: var(--bg-glass-strong);
   border: 1px solid var(--border-glow);
+  color: var(--text-heading);
+  text-align: left;
+  font-family: inherit;
   transform: rotateX(16deg) rotateY(-12deg) translateZ(0);
   transition: transform 0.45s var(--ease-expo), border-color 0.25s ease, box-shadow 0.35s ease;
   cursor: pointer;

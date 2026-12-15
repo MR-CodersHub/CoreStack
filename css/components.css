@@ -131,20 +131,31 @@ svg[stroke="#00f0ff"] {
   align-items: center;
   gap: 0.35rem;
   padding: 0.5rem 0.78rem;
+  font-family: inherit;
   font-size: 0.86rem;
   font-weight: 500;
+  line-height: inherit;
   color: var(--text-secondary);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
   border-radius: var(--radius-sm);
   transition: color var(--t-fast) ease, background var(--t-fast) ease;
   white-space: nowrap;
 }
 
-.nav-link:hover, .nav-link.active {
+.nav-link:hover,
+.nav-link.active,
+.nav-dropdown:hover > .nav-link,
+.nav-dropdown.open > .nav-link {
   color: var(--text-heading);
   background: var(--cyan-dim);
 }
 
-.nav-link.active {
+.nav-link.active,
+.nav-dropdown:has(.nav-dropdown-link.active) > .nav-link {
   color: var(--cyan-plasma);
 }
 

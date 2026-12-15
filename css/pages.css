@@ -3,17 +3,83 @@
    Every page has 6 distinct section layouts — zero repetitive card grids
    ========================================================================== */
 
+/* Hero Theme Lock — preserves Dark Theme appearance in both Dark and Light modes */
+.hero-3d-stage,
+.page-hero,
+.page-hero-compact {
+  --bg-void: #02040a;
+  --bg-space: #040814;
+  --bg-elevated: #070d1f;
+  --bg-surface: #0b132b;
+  --bg-glass: rgba(11, 19, 43, 0.68);
+  --bg-glass-strong: rgba(7, 13, 31, 0.88);
+  --text-primary: #e2e8f0;
+  --text-secondary: #94a3b8;
+  --text-muted: #7c8ba3;
+  --text-heading: #f8fafc;
+  --cyan-plasma: #00f0ff;
+  --cyan-bright: #38bdf8;
+  --cyan-dim: rgba(0, 240, 255, 0.14);
+  --violet-electric: #8b5cf6;
+  --violet-deep: #7b2cbf;
+  --violet-dim: rgba(139, 92, 246, 0.16);
+  --silver-arctic: #cbd5e1;
+  --status-nominal: #10b981;
+  --status-warning: #f59e0b;
+  --status-critical: #ef4444;
+  --accent-from: #00f0ff;
+  --accent-mid: #0ea5e9;
+  --accent-to: #8b5cf6;
+  --on-accent: #02040a;
+  --on-danger: #fca5a5;
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-glow: rgba(0, 240, 255, 0.34);
+  --border-violet: rgba(139, 92, 246, 0.36);
+  --shadow-panel: 0 24px 60px rgba(2, 4, 10, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+  --shadow-cyan: 0 0 28px rgba(0, 240, 255, 0.22);
+  --shadow-violet: 0 0 32px rgba(123, 44, 191, 0.28);
+  --grid-line: rgba(0, 240, 255, 0.055);
+  color: var(--text-primary);
+}
+
 /* Shared Page Hero Banners (non-Home) */
-.page-hero {
+.page-hero,
+.page-hero-compact {
   position: relative;
-  padding-block: clamp(4rem, 8vw, 7rem) clamp(3rem, 5vw, 4.5rem);
   overflow: hidden;
   border-bottom: 1px solid var(--border-subtle);
+  background:
+    radial-gradient(circle at 70% 25%, rgba(0, 240, 255, 0.14), transparent 48%),
+    radial-gradient(circle at 20% 70%, rgba(123, 44, 191, 0.16), transparent 50%),
+    linear-gradient(180deg, #02040a 0%, #040814 55%, #070d1f 100%);
+}
+
+.page-hero::before,
+.page-hero-compact::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(0, 240, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 240, 255, 0.055) 1px, transparent 1px);
+  background-size: 56px 56px;
+  pointer-events: none;
+  z-index: 0;
+  mask-image: radial-gradient(ellipse 90% 80% at 50% 35%, #000 35%, transparent 100%);
+}
+
+.page-hero > .container,
+.page-hero-compact > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.page-hero {
+  padding-block: clamp(4rem, 8vw, 7rem) clamp(3rem, 5vw, 4.5rem);
 }
 
 .page-hero-compact {
   padding-block: clamp(2.5rem, 4.5vw, 3.6rem) clamp(1.75rem, 3vw, 2.5rem);
-  border-bottom: 1px solid var(--border-subtle);
 }
 
 .hero-layout-split {
@@ -83,6 +149,10 @@
 
 [data-theme="light"] .hud-stat {
   background: rgba(241, 245, 249, 0.9);
+}
+
+[data-theme="light"] :is(.hero-3d-stage, .page-hero, .page-hero-compact) .hud-stat {
+  background: rgba(2, 4, 10, 0.48);
 }
 
 .hud-stat-val {
